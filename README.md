@@ -1,8 +1,15 @@
-# React + Vite
+# 📰 Blog Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple blog page built with **React** and **Tailwind CSS**, featuring:
 
-Currently, two official plugins are available:
+- 🔍 Search functionality (by title)
+- 🏷️ Category-based filtering
+- 📄 Pagination to browse posts easily
+- 📱 Responsive design for mobile and desktop
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
+- React
+- Tailwind CSS
+
+## 🌐 Live Demo
+👉 [Click here to view the Blog Page](https://blog-page-liard-five.vercel.app/)
